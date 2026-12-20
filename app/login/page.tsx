@@ -1,14 +1,17 @@
-import LoginForm from '@/components/auth/login-form';
-import ComingSoon from '@/components/home/comingsoon';
+import { Suspense } from "react";
+import LoginForm from "@/components/auth/login-form";
 
 export default function LoginPage() {
   return (
-    <div className="container mx-auto px-4 py-16">
-      {/* <div className="max-w-md mx-auto">
-        <h1 className="text-3xl font-bold mb-8 text-center font-playfair">Iniciar Sesión</h1>
-        <LoginForm />
-      </div> */}
-      <ComingSoon />
+    <div className="mx-auto max-w-md px-5 py-16">
+      <p className="text-xs uppercase tracking-[0.18em] text-neutral-500">Cuenta</p>
+      <h1 className="mt-2 font-serif text-4xl">Entrar</h1>
+      <p className="mt-3 text-neutral-600">Tu ficha te espera en cualquier dispositivo donde entres.</p>
+      <div className="mt-8">
+        <Suspense>
+          <LoginForm />
+        </Suspense>
+      </div>
     </div>
   );
 }

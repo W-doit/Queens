@@ -70,14 +70,8 @@
     @apply border-border;
   }
   body {
-    @apply text-foreground;
+    @apply bg-[#faf7f2] text-foreground;
     font-family: var(--font-raleway);
-  }
-  body.home-page {
-    background: linear-gradient(135deg, #000 75%, rgba(0,0,0,0.95) 85%, hsl(41, 60%, 30%) 100%);
-  }
-  body:not(.home-page) {
-    @apply bg-white;
   }
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-playfair);

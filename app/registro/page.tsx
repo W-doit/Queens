@@ -1,14 +1,16 @@
-import RegistrationForm from '@/components/auth/registration-form';
-import ComingSoon from '@/components/home/comingsoon';
+import RegistrationForm from "@/components/auth/registration-form";
 
-export default function RegistrationPage() {
+export default function RegistroPage() {
   return (
-    <div className="container mx-auto px-4 py-16">
-      {/* <div className="max-w-md mx-auto">
-        <h1 className="text-3xl font-bold mb-8 text-center font-playfair">Crear una cuenta</h1>
+    <div className="mx-auto max-w-md px-5 py-16">
+      <p className="text-xs uppercase tracking-[0.18em] text-neutral-500">Cuenta</p>
+      <h1 className="mt-2 font-serif text-4xl">Crear cuenta</h1>
+      <p className="mt-3 text-neutral-600">
+        Si acabas de hacer la cita, la guardamos al registrarte. No hay correo de recuperación: la contraseña se cambia dentro de la cuenta.
+      </p>
+      <div className="mt-8">
         <RegistrationForm />
-      </div> */}
-      <ComingSoon />
+      </div>
     </div>
   );
 }

@@ -1,0 +1,98 @@
+{
+  "pixie": {
+    "src": "/haircuts/pixie.png",
+    "width": 864,
+    "height": 1152,
+    "hole": {
+      "cx": 434.0,
+      "cy": 601,
+      "w": 388,
+      "hairline": 501,
+      "chin": 997
+    }
+  },
+  "bob": {
+    "src": "/haircuts/bob.png",
+    "width": 864,
+    "height": 1152,
+    "hole": {
+      "cx": 435.5,
+      "cy": 592,
+      "w": 333,
+      "hairline": 470,
+      "chin": 896
+    }
+  },
+  "chin": {
+    "src": "/haircuts/chin.png",
+    "width": 864,
+    "height": 1152,
+    "hole": {
+      "cx": 431.5,
+      "cy": 596,
+      "w": 319,
+      "hairline": 478,
+      "chin": 886
+    }
+  },
+  "lob": {
+    "src": "/haircuts/lob.png",
+    "width": 864,
+    "height": 1152,
+    "hole": {
+      "cx": 433.0,
+      "cy": 561,
+      "w": 352,
+      "hairline": 372,
+      "chin": 822
+    }
+  },
+  "long": {
+    "src": "/haircuts/long.png",
+    "width": 864,
+    "height": 1152,
+    "hole": {
+      "cx": 432.5,
+      "cy": 562,
+      "w": 353,
+      "hairline": 343,
+      "chin": 794
+    }
+  },
+  "layers": {
+    "src": "/haircuts/layers.png",
+    "width": 864,
+    "height": 1152,
+    "hole": {
+      "cx": 433.5,
+      "cy": 389,
+      "w": 273,
+      "hairline": 331,
+      "chin": 680
+    }
+  },
+  "curtain": {
+    "src": "/haircuts/curtain.png",
+    "width": 864,
+    "height": 1152,
+    "hole": {
+      "cx": 432.5,
+      "cy": 536,
+      "w": 333,
+      "hairline": 451,
+      "chin": 877
+    }
+  },
+  "waves": {
+    "src": "/haircuts/waves.png",
+    "width": 864,
+    "height": 1152,
+    "hole": {
+      "cx": 438.0,
+      "cy": 407,
+      "w": 286,
+      "hairline": 224,
+      "chin": 590
+    }
+  }
+}
